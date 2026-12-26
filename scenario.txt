@@ -1,0 +1,17 @@
+importer data/livres.csv
+isbn 9780000020000
+titre systemes et societe 0
+emprunter 9780000020000
+emprunter 9780000020000
+rendre 9780000020376
+annuler
+annuler
+annuler
+ajouter 9780306406157;Le langage C;Kernighan B.;1988;0;2
+ajouter 9780306406158;Cle fausse;Auteur;2000;0;1
+ajouter 9780306406157;Doublon;Auteur;2000;0;1
+supprimer 9780000020000
+isbn 9780000020000
+stats
+sauver data/session.bib
+quitter
